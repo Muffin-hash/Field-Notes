@@ -1,0 +1,30 @@
+name: asl_internship_mobile_week5
+description: State-managed, offline-aware Flutter internship project for Advance Soft Logics Week 5.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_riverpod: ^2.5.1
+  firebase_core: ^3.2.0
+  cloud_firestore: ^5.1.0
+  connectivity_plus: ^6.0.3
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+dependency_overrides:
+  # Keeps the sample build compatible with current Flutter/Dart SDKs.
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
