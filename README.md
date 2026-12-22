@@ -14,7 +14,6 @@ Visual polish	Centralized Material 3 theme, color tokens, rounded cards, consist
 Bonus provider test	test/notes_search_provider_test.dart verifies the debounce behavior.
 Permission-safe behavior	The location permission state can represent denial without crashing or blocking cached notes.
 Pull-to-refresh	The notes list is wrapped in RefreshIndicator.
-
 Quick start
 Install Flutter 3.22 or newer and verify the toolchain with flutter doctor. From the project root, run:
 flutter pub get
